@@ -10,16 +10,16 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@fontsource-variable/plus-jakarta-sans": "^5.3.0",
-    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
     "qrcode": "^1.5.4",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "react-router-dom": "^7.6.0"
+    "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
     "@types/qrcode": "^1.5.5",
-    "@types/react": "^19.1.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.1.0",
     "@vitejs/plugin-react": "^4.6.0",
     "typescript": "^5.8.0",
